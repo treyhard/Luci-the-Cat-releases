@@ -1,8 +1,8 @@
 # Luci the Cat
 
-Pixel-artowy kocur devon rex, który mieszka na Twoim pulpicie. Chodzi po pasku zadań i oknach, śpi na poduszce, drapie drapak, poluje na kursor, muchy i myszy, zrzuca kubki i czasem wychodzi za ekran. Działa na Windows i Linuksie.
+Pixel-artowy kocur devon rex, który mieszka na Twoim pulpicie. Chodzi po pasku zadań i oknach, śpi na poduszce, drapie drapak, poluje na kursor, muchy i myszy, zrzuca kubki z półki, skacze po małpim gaju i czasem wychodzi za ekran. Działa na Windows i Linuksie.
 
-![Luci idzie po pasku zadań, siada, dostaje głaski i zasypia na poduszce](luci.png)
+![Luci wchodzi, zrzuca kubek z półki, strąca pająka, skacze po małpim gaju i zasypia na poduszce](luci.png)
 
 ## Pobieranie
 
@@ -66,6 +66,15 @@ chmod +x ~/.local/bin/luci-pet
 | Wygląd | umaszczenie, obrys, rozmiar, ekran |
 | Dźwięk | dźwięki, głos |
 | Program | dzień Luciego, autostart, aktualizacje |
+
+## Psoty
+
+Luci sam wymyśla sobie zajęcia. Każde z nich włączysz i wyłączysz w menu **Zachowanie → Psoty**, a świeżo włączone od razu pokaże.
+
+- **Półka:** z boku ekranu wysuwa się deska z doniczką i kubkiem. Luci patrzy na Ciebie i zrzuca kubek na pasek zadań, a czasem i doniczkę. Rozsypaną ziemię sprzątasz kliknięciem.
+- **Małpi gaj:** w losowym miejscu wyskakuje kilka półek z książkami i kwiatkami, za każdym razem w innym układzie. Luci skacze po nich i huśta się na kłębku, aż pęknie sznurek.
+- **Goście i rekwizyty:** pająk na nitce, mysz, telewizor, laptop, bańki, szuflada, pudełko po pizzy, w grudniu choinka.
+- **Dziwactwa:** pogoń za ogonem, nocne szaleństwo, polowanie na nic, obrażanie się.
 
 ## Umaszczenia i obrys
 
